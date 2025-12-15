@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المؤتمر الدولي للغة العربية 2025</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-mosque"></i>
+                <span>مؤتمر العربية</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#about">عن المؤتمر</a></li>
+                <li><a href="#speakers">المتحدثون</a></li>
+                <li><a href="#schedule">البرنامج</a></li>
+                <li><a href="#topics">المحاور</a></li>
+                <li><a href="#venue">المكان</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <a href="#register" class="btn btn-primary nav-btn">سجّل الآن</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                <span>النسخة الخامسة</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">المؤتمر الدولي</span>
+                <span class="title-line gradient-text">للغة العربية</span>
+            </h1>
+            <p class="hero-subtitle">نحو آفاق جديدة في خدمة لغة الضاد</p>
+            <div class="hero-info">
+                <div class="info-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>15-17 مارس 2025</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>الرياض، المملكة العربية السعودية</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="#register" class="btn btn-primary btn-lg">
+                    <i class="fas fa-user-plus"></i>
+                    سجّل الآن
+                </a>
+                <a href="#about" class="btn btn-outline btn-lg">
+                    <i class="fas fa-info-circle"></i>
+                    اعرف المزيد
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50">0</span>+
+                    <span class="stat-label">متحدث</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="30">0</span>+
+                    <span class="stat-label">دولة</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="1000">0</span>+
+                    <span class="stat-label">مشارك</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="20">0</span>+
+                    <span class="stat-label">ورشة عمل</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>اسحب للأسفل</span>
+        </div>
+    </header>
+
+    <!-- العد التنازلي -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2 class="section-subtitle">الوقت المتبقي للمؤتمر</h2>
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">يوم</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">ساعة</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">دقيقة</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">ثانية</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- عن المؤتمر -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">من نحن</span>
+                <h2 class="section-title">عن المؤتمر</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-text">
+                        المؤتمر الدولي للغة العربية هو أكبر تجمع علمي وأكاديمي يهدف إلى تعزيز مكانة اللغة العربية 
+                        وتطوير أساليب تعليمها ونشرها في العالم. يجمع المؤتمر نخبة من العلماء والباحثين والمهتمين 
+                        باللغة العربية من مختلف أنحاء العالم.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>أبحاث علمية محكّمة</h4>
+                                <p>أكثر من 200 بحث علمي محكّم من باحثين متميزين</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>ورش عمل تفاعلية</h4>
+                                <p>ورش عمل متخصصة في تعليم العربية والتقنيات الحديثة</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>تواصل عالمي</h4>
+                                <p>فرصة للتواصل مع خبراء من أكثر من 30 دولة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-card">
+                        <div class="image-placeholder">
+                            <i class="fas fa-book-open"></i>
+                            <span>اللغة العربية</span>
+                        </div>
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- أهداف المؤتمر -->
+    <section class="goals-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">رؤيتنا</span>
+                <h2 class="section-title">أهداف المؤتمر</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="goals-grid">
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>تعزيز الهوية</h3>
+                    <p>تعزيز الهوية اللغوية والثقافية للناطقين بالعربية</p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>التقنية والعربية</h3>
+                    <p>دمج التقنيات الحديثة في تعليم ونشر اللغة العربية</p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>التعاون الدولي</h3>
+                    <p>بناء شراكات دولية لخدمة اللغة العربية</p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>الابتكار</h3>
+                    <p>تشجيع الابتكار في مجال تعليم اللغة العربية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المتحدثون -->
+    <section class="speakers-section" id="speakers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">خبراؤنا</span>
+                <h2 class="section-title">المتحدثون الرئيسيون</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="speakers-grid">
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="speaker-social">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3>د. أحمد المصري</h3>
+                        <p class="speaker-title">أستاذ اللغويات - جامعة القاهرة</p>
+                        <p class="speaker-topic">
+                            <i class="fas fa-microphone"></i>
+                            مستقبل اللغة العربية في العصر الرقمي
+                        </p>
+                    </div>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="speaker-social">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3>د. فاطمة الزهراء</h3>
+                        <p class="speaker-title">خبيرة الذكاء الاصطناعي - MIT</p>
+                        <p class="speaker-topic">
+                            <i class="fas fa-microphone"></i>
+                            الذكاء الاصطناعي وتعليم العربية
+                        </p>
+                    </div>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="speaker-social">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3>د. محمد العلي</h3>
+                        <p class="speaker-title">رئيس مجمع اللغة العربية</p>
+                        <p class="speaker-topic">
+                            <i class="fas fa-microphone"></i>
+                            تحديات التعريب في العلوم الحديثة
+                        </p>
+                    </div>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="speaker-social">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="speaker-info">
+                        <h3>د. نورة السالم</h3>
+                        <p class="speaker-title">باحثة في اللسانيات - جامعة الملك سعود</p>
+                        <p class="speaker-topic">
+                            <i class="fas fa-microphone"></i>
+                            تطور اللهجات العربية
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#" class="btn btn-outline">
+                    <i class="fas fa-users"></i>
+                    عرض جميع المتحدثين
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- البرنامج -->
+    <section class="schedule-section" id="schedule">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">الجدول الزمني</span>
+                <h2 class="section-title">برنامج المؤتمر</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="schedule-tabs">
+                <button class="tab-btn active" data-day="1">اليوم الأول</button>
+                <button class="tab-btn" data-day="2">اليوم الثاني</button>
+                <button class="tab-btn" data-day="3">اليوم الثالث</button>
+            </div>
+            <div class="schedule-content">
+                <div class="schedule-day active" id="day-1">
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">08:00</span>
+                            <span class="period">صباحاً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>التسجيل والاستقبال</h4>
+                            <p>استقبال المشاركين وتسليم الحقائب</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                القاعة الرئيسية
+                            </span>
+                        </div>
+                    </div>
+                    <div class="schedule-item highlight">
+                        <div class="schedule-time">
+                            <span class="time">09:30</span>
+                            <span class="period">صباحاً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>حفل الافتتاح</h4>
+                            <p>كلمة الرعاة وضيوف الشرف</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                المسرح الكبير
+                            </span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">11:00</span>
+                            <span class="period">صباحاً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>الجلسة الأولى: مستقبل العربية</h4>
+                            <p>د. أحمد المصري - مستقبل اللغة العربية في العصر الرقمي</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                قاعة الندوات A
+                            </span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">01:00</span>
+                            <span class="period">ظهراً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>استراحة الغداء</h4>
+                            <p>بوفيه مفتوح</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                صالة الطعام
+                            </span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">03:00</span>
+                            <span class="period">عصراً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>ورشة عمل: التقنيات الحديثة</h4>
+                            <p>تعليم العربية باستخدام الذكاء الاصطناعي</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                معمل الحاسوب
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="schedule-day" id="day-2">
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">09:00</span>
+                            <span class="period">صباحاً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>الجلسة الثانية: اللسانيات الحاسوبية</h4>
+                            <p>د. فاطمة الزهراء - الذكاء الاصطناعي وتعليم العربية</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                قاعة الندوات A
+                            </span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">11:00</span>
+                            <span class="period">صباحاً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>جلسة نقاشية: تحديات التعريب</h4>
+                            <p>حوار مفتوح مع نخبة من الخبراء</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                قاعة الندوات B
+                            </span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">02:00</span>
+                            <span class="period">ظهراً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>ورش عمل متوازية</h4>
+                            <p>اختر الورشة المناسبة لاهتماماتك</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                قاعات متعددة
+                            </span>
+                        </div>
+                    </div>
+                    <div class="schedule-item highlight">
+                        <div class="schedule-time">
+                            <span class="time">07:00</span>
+                            <span class="period">مساءً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>حفل عشاء المؤتمر</h4>
+                            <p>أمسية ثقافية وفنية</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                القاعة الملكية
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="schedule-day" id="day-3">
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">09:00</span>
+                            <span class="period">صباحاً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>عرض الأبحاث المحكّمة</h4>
+                            <p>جلسات عرض الأبحاث العلمية</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                قاعات متعددة
+                            </span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">
+                            <span class="time">12:00</span>
+                            <span class="period">ظهراً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>الجلسة الختامية: التوصيات</h4>
+                            <p>مناقشة وإقرار توصيات المؤتمر</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                القاعة الرئيسية
+                            </span>
+                        </div>
+                    </div>
+                    <div class="schedule-item highlight">
+                        <div class="schedule-time">
+                            <span class="time">02:00</span>
+                            <span class="period">ظهراً</span>
+                        </div>
+                        <div class="schedule-details">
+                            <h4>حفل الختام وتوزيع الشهادات</h4>
+                            <p>تكريم المشاركين وتوزيع الجوائز</p>
+                            <span class="schedule-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                المسرح الكبير
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- محاور المؤتمر -->
+    <section class="topics-section" id="topics">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-badge">المحاور</span>
+                <h2 class="section-title">محاور المؤتمر</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="topics-grid">
+                <div class="topic-card">
+                    <div class="topic-number">01</div>
+                    <h3>اللغة العربية والتقنية</h3>
+                    <p>دور التكنولوجيا في تعليم ونشر اللغة العربية</p>
+                    <ul class="topic-list">
+                        <li>الذكاء الاصطناعي وتعليم العربية</li>
+                        <li>تطبيقات تعلم اللغة</li>
+                        <li>المحتوى الرقمي العربي</li>
+                    </ul>
+                </div>
+                <div class="topic-card">
+                    <div class="topic-number">02</div>
+                    <h3>التعريب والترجمة</h3>
+                    <p>تحديات وآفاق التعريب في العلوم الحديثة</p>
+                    <ul class="topic-list">
+                        <li>ترجمة المصطلحات العلمية</li>
+                        <li>توحيد المصطلحات</li>
+                        <li>الترجمة الآلية</li>
+                    </ul>
+                </div>
+                <div class="topic-card">
+                    <div class="topic-number">03</div>
+                    <h3>تعليم العربية لغير الناطقين</h3>
+                    <p>أساليب وطرق تعليم العربية عالمياً</p>
+                    <ul class="topic-list">
+                        <li>مناهج تعليم العربية</li>
+                        <li>إعداد المعلمين</li>
+                        <li>الاختبارات المعيارية</li>
+                    </ul>
+                </div>
+                <div class="topic-card">
+                    <div class="topic-number">04</div>
+                    <h3>اللسانيات العربية</h3>
+                    <p>دراسات لغوية وصوتية ونحوية</p>
+                    <ul class="topic-list">
+                        <li>اللسانيات الحاسوبية</li>
+                        <li>علم الأصوات</li>
+                        <li>النحو والصرف</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التسجيل -->
+    <section class="registration-section" id="register">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">انضم إلينا</span>
+                <h2 class="section-title">سجّل في المؤتمر</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>الحضور العادي</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">150</span>
+                        </div>
+                        <p>تسجيل مبكر</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> حضور جميع الجلسات</li>
+                        <li><i class="fas fa-check"></i> حقيبة المؤتمر</li>
+                        <li><i class="fas fa-check"></i> شهادة حضور</li>
+                        <li><i class="fas fa-check"></i> وجبات خفيفة</li>
+                        <li><i class="fas fa-times"></i> ورش العمل</li>
+                        <li><i class="fas fa-times"></i> حفل العشاء</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">اختر هذه الباقة</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">الأكثر طلباً</div>
+                    <div class="pricing-header">
+                        <h3>الباقة الكاملة</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">300</span>
+                        </div>
+                        <p>تسجيل مبكر</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> حضور جميع الجلسات</li>
+                        <li><i class="fas fa-check"></i> حقيبة المؤتمر VIP</li>
+                        <li><i class="fas fa-check"></i> شهادة حضور مميزة</li>
+                        <li><i class="fas fa-check"></i> جميع الوجبات</li>
+                        <li><i class="fas fa-check"></i> جميع ورش العمل</li>
+                        <li><i class="fas fa-check"></i> حفل العشاء</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block">اختر هذه الباقة</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>الحضور الافتراضي</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">75</span>
+                        </div>
+                        <p>تسجيل مبكر</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> بث مباشر للجلسات</li>
+                        <li><i class="fas fa-check"></i> تسجيلات الجلسات</li>
+                        <li><i class="fas fa-check"></i> شهادة حضور إلكترونية</li>
+                        <li><i class="fas fa-check"></i> المواد العلمية</li>
+                        <li><i class="fas fa-times"></i> ورش العمل الحضورية</li>
+                        <li><i class="fas fa-times"></i> التواصل المباشر</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">اختر هذه الباقة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- مكان المؤتمر -->
+    <section class="venue-section" id="venue">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">الموقع</span>
+                <h2 class="section-title">مكان انعقاد المؤتمر</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="venue-content">
+                <div class="venue-info">
+                    <h3>مركز الملك عبدالعزيز للمؤتمرات</h3>
+                    <p>يقع المركز في قلب مدينة الرياض، ويتميز بتجهيزات عالمية المستوى وسهولة الوصول من جميع أنحاء المدينة.</p>
+                    <div class="venue-features">
+                        <div class="venue-feature">
+                            <i class="fas fa-wifi"></i>
+                            <span>إنترنت فائق السرعة</span>
+                        </div>
+                        <div class="venue-feature">
+                            <i class="fas fa-parking"></i>
+                            <span>مواقف سيارات مجانية</span>
+                        </div>
+                        <div class="venue-feature">
+                            <i class="fas fa-utensils"></i>
+                            <span>مطاعم وكافيهات</span>
+                        </div>
+                        <div class="venue-feature">
+                            <i class="fas fa-wheelchair"></i>
+                            <span>مرافق لذوي الاحتياجات</span>
+                        </div>
+                    </div>
+                    <div class="venue-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>العنوان:</strong>
+                            <p>طريق الملك فهد، حي العليا، الرياض 12211</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="venue-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <span>الخريطة التفاعلية</span>
+                        <a href="#" class="btn btn-sm btn-outline">
+                            <i class="fas fa-directions"></i>
+                            الاتجاهات
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الرعاة -->
+    <section class="sponsors-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">شركاؤنا</span>
+                <h2 class="section-title">رعاة المؤتمر</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="sponsors-tier">
+                <h3 class="tier-title">الراعي الذهبي</h3>
+                <div class="sponsors-grid gold">
+                    <div class="sponsor-logo">
+                        <i class="fas fa-building"></i>
+                        <span>الشركة الأولى</span>
+                    </div>
+                    <div class="sponsor-logo">
+                        <i class="fas fa-university"></i>
+                        <span>الجامعة الرائدة</span>
+                    </div>
+                </div>
+            </div>
+            <div class="sponsors-tier">
+                <h3 class="tier-title">الراعي الفضي</h3>
+                <div class="sponsors-grid silver">
+                    <div class="sponsor-logo">
+                        <i class="fas fa-landmark"></i>
+                        <span>المؤسسة الثانية</span>
+                    </div>
+                    <div class="sponsor-logo">
+                        <i class="fas fa-briefcase"></i>
+                        <span>شركة التقنية</span>
+                    </div>
+                    <div class="sponsor-logo">
+                        <i class="fas fa-book"></i>
+                        <span>دار النشر</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تواصل معنا -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">تواصل</span>
+                <h2 class="section-title">تواصل معنا</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>معلومات التواصل</h3>
+                    <p>نسعد بتواصلكم معنا للاستفسار عن أي معلومات تخص المؤتمر</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <strong>البريد الإلكتروني</strong>
+                                <p>info@arabicconf.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <strong>الهاتف</strong>
+                                <p dir="ltr">+966 11 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <strong>ساعات العمل</strong>
+                                <p>الأحد - الخميس: 9ص - 5م</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">الاسم الكامل</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">الموضوع</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i>
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- النشرة البريدية -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3>اشترك في نشرتنا البريدية</h3>
+                    <p>احصل على آخر الأخبار والتحديثات حول المؤتمر</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                    <button type="submit" class="btn btn-primary">اشترك الآن</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-mosque"></i>
+                        <span>مؤتمر العربية</span>
+                    </a>
+                    <p>المؤتمر الدولي للغة العربية - نحو آفاق جديدة في خدمة لغة الضاد</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#about">عن المؤتمر</a></li>
+                        <li><a href="#speakers">المتحدثون</a></li>
+                        <li><a href="#schedule">البرنامج</a></li>
+                        <li><a href="#register">التسجيل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>معلومات</h4>
+                    <ul>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                        <li><a href="#">تقديم ورقة بحثية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>تواصل معنا</h4>
+                    <p><i class="fas fa-envelope"></i> info@arabicconf.com</p>
+                    <p><i class="fas fa-phone"></i> <span dir="ltr">+966 11 123 4567</span></p>
+                    <p><i class="fas fa-map-marker-alt"></i> الرياض، السعودية</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 المؤتمر الدولي للغة العربية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر العودة للأعلى -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

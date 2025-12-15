@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التسجيل - المؤتمر الدولي للغة العربية 2025</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .registration-page {
+            min-height: 100vh;
+            padding-top: 100px;
+            background: var(--bg-secondary);
+        }
+        
+        .registration-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .registration-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .registration-form-card {
+            background: var(--bg-primary);
+            border-radius: var(--border-radius-lg);
+            padding: 50px;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .form-section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .form-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .form-section-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .form-section-title i {
+            color: var(--secondary-color);
+        }
+        
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+        
+        .radio-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .radio-item {
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .radio-item input {
+            display: none;
+        }
+        
+        .radio-item label {
+            display: block;
+            padding: 20px;
+            background: var(--bg-secondary);
+            border: 2px solid transparent;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .radio-item input:checked + label {
+            border-color: var(--primary-color);
+            background: rgba(26, 95, 122, 0.1);
+        }
+        
+        .radio-item label:hover {
+            border-color: var(--primary-light);
+        }
+        
+        .radio-item .plan-name {
+            font-weight: 700;
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: var(--text-primary);
+        }
+        
+        .radio-item .plan-price {
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+        
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .checkbox-item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        
+        .checkbox-item label {
+            cursor: pointer;
+            color: var(--text-secondary);
+        }
+        
+        .checkbox-item label a {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+        
+        .total-section {
+            background: var(--bg-gradient);
+            color: var(--text-light);
+            padding: 25px;
+            border-radius: var(--border-radius);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        
+        .total-label {
+            font-size: 18px;
+        }
+        
+        .total-amount {
+            font-size: 32px;
+            font-weight: 900;
+        }
+        
+        @media (max-width: 768px) {
+            .registration-form-card {
+                padding: 30px 20px;
+            }
+            
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .radio-group {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-mosque"></i>
+                <span>مؤتمر العربية</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="../index.html#about">عن المؤتمر</a></li>
+                <li><a href="../index.html#speakers">المتحدثون</a></li>
+                <li><a href="../index.html#schedule">البرنامج</a></li>
+                <li><a href="../index.html#contact">تواصل معنا</a></li>
+            </ul>
+            <a href="#" class="btn btn-primary nav-btn">سجّل الآن</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="registration-page">
+        <div class="registration-container">
+            <div class="registration-header">
+                <span class="section-badge">انضم إلينا</span>
+                <h1 class="section-title">نموذج التسجيل</h1>
+                <p style="color: var(--text-secondary); margin-top: 15px;">
+                    سجّل الآن للمشاركة في المؤتمر الدولي للغة العربية 2025
+                </p>
+            </div>
+            
+            <div class="registration-form-card">
+                <form id="registrationForm">
+                    <!-- المعلومات الشخصية -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">
+                            <i class="fas fa-user"></i>
+                            المعلومات الشخصية
+                        </h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="firstName">الاسم الأول *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">اسم العائلة *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">رقم الهاتف *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="country">الدولة *</label>
+                                <select id="country" name="country" required style="width:100%;padding:15px;border:2px solid #e9ecef;border-radius:12px;font-family:inherit;">
+                                    <option value="">اختر الدولة</option>
+                                    <option value="SA">المملكة العربية السعودية</option>
+                                    <option value="AE">الإمارات العربية المتحدة</option>
+                                    <option value="EG">مصر</option>
+                                    <option value="JO">الأردن</option>
+                                    <option value="LB">لبنان</option>
+                                    <option value="KW">الكويت</option>
+                                    <option value="QA">قطر</option>
+                                    <option value="BH">البحرين</option>
+                                    <option value="OM">عُمان</option>
+                                    <option value="MA">المغرب</option>
+                                    <option value="DZ">الجزائر</option>
+                                    <option value="TN">تونس</option>
+                                    <option value="IQ">العراق</option>
+                                    <option value="SY">سوريا</option>
+                                    <option value="PS">فلسطين</option>
+                                    <option value="SD">السودان</option>
+                                    <option value="other">أخرى</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="city">المدينة *</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المعلومات المهنية -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">
+                            <i class="fas fa-briefcase"></i>
+                            المعلومات المهنية
+                        </h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="organization">المؤسسة / الجامعة</label>
+                                <input type="text" id="organization" name="organization">
+                            </div>
+                            <div class="form-group">
+                                <label for="position">المنصب / الوظيفة</label>
+                                <input type="text" id="position" name="position">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="specialization">التخصص</label>
+                                <input type="text" id="specialization" name="specialization">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- اختيار الباقة -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">
+                            <i class="fas fa-ticket-alt"></i>
+                            اختر باقة التسجيل
+                        </h3>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="plan1" name="plan" value="basic" required>
+                                <label for="plan1">
+                                    <div class="plan-name">الحضور العادي</div>
+                                    <div class="plan-price">$150</div>
+                                </label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="plan2" name="plan" value="full">
+                                <label for="plan2">
+                                    <div class="plan-name">الباقة الكاملة</div>
+                                    <div class="plan-price">$300</div>
+                                </label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="plan3" name="plan" value="virtual">
+                                <label for="plan3">
+                                    <div class="plan-name">الحضور الافتراضي</div>
+                                    <div class="plan-price">$75</div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- الورش -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            ورش العمل (اختياري)
+                        </h3>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="workshop1" name="workshops" value="ai">
+                                <label for="workshop1">ورشة الذكاء الاصطناعي وتعليم العربية (+$50)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="workshop2" name="workshops" value="apps">
+                                <label for="workshop2">ورشة تطوير تطبيقات تعلم اللغة (+$50)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="workshop3" name="workshops" value="calligraphy">
+                                <label for="workshop3">ورشة الخط العربي (+$30)</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- الموافقة -->
+                    <div class="form-section">
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <label for="terms">أوافق على <a href="#">الشروط والأحكام</a> و <a href="#">سياسة الخصوصية</a> *</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <label for="newsletter">أرغب في الاشتراك في النشرة البريدية للمؤتمر</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المجموع -->
+                    <div class="total-section">
+                        <span class="total-label">إجمالي المبلغ:</span>
+                        <span class="total-amount" id="totalAmount">$0</span>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-lg btn-block">
+                        <i class="fas fa-credit-card"></i>
+                        متابعة الدفع
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- الفوتر المصغر -->
+    <footer style="background: var(--bg-dark); color: white; padding: 30px 0; text-align: center; margin-top: 80px;">
+        <p>&copy; 2025 المؤتمر الدولي للغة العربية. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        // حساب المبلغ الإجمالي
+        const planPrices = {
+            basic: 150,
+            full: 300,
+            virtual: 75
+        };
+        
+        const workshopPrices = {
+            ai: 50,
+            apps: 50,
+            calligraphy: 30
+        };
+        
+        function updateTotal() {
+            let total = 0;
+            
+            // Get selected plan
+            const selectedPlan = document.querySelector('input[name="plan"]:checked');
+            if (selectedPlan) {
+                total += planPrices[selectedPlan.value];
+            }
+            
+            // Get selected workshops
+            const workshops = document.querySelectorAll('input[name="workshops"]:checked');
+            workshops.forEach(workshop => {
+                total += workshopPrices[workshop.value];
+            });
+            
+            document.getElementById('totalAmount').textContent = `$${total}`;
+        }
+        
+        // Add event listeners
+        document.querySelectorAll('input[name="plan"]').forEach(radio => {
+            radio.addEventListener('change', updateTotal);
+        });
+        
+        document.querySelectorAll('input[name="workshops"]').forEach(checkbox => {
+            checkbox.addEventListener('change', updateTotal);
+        });
+        
+        // Form submission
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('تم استلام طلب التسجيل بنجاح! سيتم توجيهك لصفحة الدفع.');
+        });
+        
+        // Mobile menu
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

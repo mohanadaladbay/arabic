@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المتحدثون - المؤتمر الدولي للغة العربية 2025</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .speakers-page {
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        
+        .speakers-hero {
+            background: var(--bg-gradient);
+            padding: 80px 0;
+            text-align: center;
+            color: var(--text-light);
+        }
+        
+        .speakers-hero h1 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 15px;
+        }
+        
+        .speakers-hero p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 18px;
+        }
+        
+        .speakers-container {
+            padding: 80px 0;
+        }
+        
+        .speakers-filter {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            padding: 12px 28px;
+            background: var(--bg-secondary);
+            border: none;
+            border-radius: var(--border-radius);
+            font-size: 15px;
+            font-weight: 600;
+            font-family: var(--font-family);
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .filter-btn:hover {
+            background: rgba(26, 95, 122, 0.1);
+            color: var(--primary-color);
+        }
+        
+        .filter-btn.active {
+            background: var(--bg-gradient);
+            color: var(--text-light);
+        }
+        
+        .speakers-full-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .speaker-full-card {
+            background: var(--bg-primary);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+        
+        .speaker-full-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .speaker-full-image {
+            height: 280px;
+            background: var(--bg-gradient);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .speaker-full-image i {
+            font-size: 100px;
+            color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .speaker-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--secondary-color);
+            color: var(--bg-dark);
+            padding: 6px 15px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+        
+        .speaker-full-info {
+            padding: 30px;
+        }
+        
+        .speaker-full-info h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--text-primary);
+        }
+        
+        .speaker-full-title {
+            color: var(--primary-color);
+            font-weight: 500;
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+        
+        .speaker-full-bio {
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .speaker-full-topic {
+            background: var(--bg-secondary);
+            padding: 15px;
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+        }
+        
+        .speaker-full-topic h4 {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+        }
+        
+        .speaker-full-topic p {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        
+        .speaker-full-social {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .speaker-full-social a {
+            width: 40px;
+            height: 40px;
+            background: var(--bg-secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            transition: var(--transition);
+        }
+        
+        .speaker-full-social a:hover {
+            background: var(--bg-gradient);
+            color: var(--text-light);
+        }
+        
+        @media (max-width: 768px) {
+            .speakers-filter {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .filter-btn {
+                width: 100%;
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-mosque"></i>
+                <span>مؤتمر العربية</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="../index.html#about">عن المؤتمر</a></li>
+                <li><a href="#" class="active">المتحدثون</a></li>
+                <li><a href="../index.html#schedule">البرنامج</a></li>
+                <li><a href="../index.html#contact">تواصل معنا</a></li>
+            </ul>
+            <a href="register.html" class="btn btn-primary nav-btn">سجّل الآن</a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="speakers-page">
+        <div class="speakers-hero">
+            <div class="container">
+                <h1>المتحدثون</h1>
+                <p>نخبة من الخبراء والباحثين من مختلف أنحاء العالم</p>
+            </div>
+        </div>
+        
+        <div class="speakers-container">
+            <div class="container">
+                <div class="speakers-filter">
+                    <button class="filter-btn active" data-filter="all">الجميع</button>
+                    <button class="filter-btn" data-filter="keynote">المتحدثون الرئيسيون</button>
+                    <button class="filter-btn" data-filter="workshop">مقدمو الورش</button>
+                    <button class="filter-btn" data-filter="panel">المشاركون في الجلسات</button>
+                </div>
+                
+                <div class="speakers-full-grid">
+                    <!-- المتحدث 1 -->
+                    <div class="speaker-full-card" data-category="keynote">
+                        <div class="speaker-full-image">
+                            <i class="fas fa-user"></i>
+                            <span class="speaker-badge">متحدث رئيسي</span>
+                        </div>
+                        <div class="speaker-full-info">
+                            <h3>د. أحمد المصري</h3>
+                            <p class="speaker-full-title">أستاذ اللغويات - جامعة القاهرة</p>
+                            <p class="speaker-full-bio">
+                                خبير في اللسانيات العربية مع أكثر من 25 عاماً من الخبرة في مجال تطوير
+                                مناهج تعليم اللغة العربية. صاحب العديد من المؤلفات والأبحاث المحكّمة.
+                            </p>
+                            <div class="speaker-full-topic">
+                                <h4>موضوع المحاضرة</h4>
+                                <p>مستقبل اللغة العربية في العصر الرقمي</p>
+                            </div>
+                            <div class="speaker-full-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المتحدث 2 -->
+                    <div class="speaker-full-card" data-category="keynote">
+                        <div class="speaker-full-image">
+                            <i class="fas fa-user"></i>
+                            <span class="speaker-badge">متحدث رئيسي</span>
+                        </div>
+                        <div class="speaker-full-info">
+                            <h3>د. فاطمة الزهراء</h3>
+                            <p class="speaker-full-title">خبيرة الذكاء الاصطناعي - MIT</p>
+                            <p class="speaker-full-bio">
+                                باحثة متخصصة في تطبيقات الذكاء الاصطناعي في معالجة اللغات الطبيعية،
+                                مع تركيز خاص على اللغة العربية وتحدياتها التقنية.
+                            </p>
+                            <div class="speaker-full-topic">
+                                <h4>موضوع المحاضرة</h4>
+                                <p>الذكاء الاصطناعي وتعليم العربية</p>
+                            </div>
+                            <div class="speaker-full-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المتحدث 3 -->
+                    <div class="speaker-full-card" data-category="keynote">
+                        <div class="speaker-full-image">
+                            <i class="fas fa-user"></i>
+                            <span class="speaker-badge">متحدث رئيسي</span>
+                        </div>
+                        <div class="speaker-full-info">
+                            <h3>د. محمد العلي</h3>
+                            <p class="speaker-full-title">رئيس مجمع اللغة العربية</p>
+                            <p class="speaker-full-bio">
+                                يقود جهود تعريب المصطلحات العلمية وتوحيدها على مستوى العالم العربي.
+                                له إسهامات كبيرة في مجال التعريب والترجمة.
+                            </p>
+                            <div class="speaker-full-topic">
+                                <h4>موضوع المحاضرة</h4>
+                                <p>تحديات التعريب في العلوم الحديثة</p>
+                            </div>
+                            <div class="speaker-full-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المتحدث 4 -->
+                    <div class="speaker-full-card" data-category="keynote">
+                        <div class="speaker-full-image">
+                            <i class="fas fa-user"></i>
+                            <span class="speaker-badge">متحدث رئيسي</span>
+                        </div>
+                        <div class="speaker-full-info">
+                            <h3>د. نورة السالم</h3>
+                            <p class="speaker-full-title">باحثة في اللسانيات - جامعة الملك سعود</p>
+                            <p class="speaker-full-bio">
+                                متخصصة في دراسة اللهجات العربية وتطورها. لها أبحاث رائدة في
+                                مجال علم الأصوات العربية والصرف.
+                            </p>
+                            <div class="speaker-full-topic">
+                                <h4>موضوع المحاضرة</h4>
+                                <p>تطور اللهجات العربية</p>
+                            </div>
+                            <div class="speaker-full-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المتحدث 5 -->
+                    <div class="speaker-full-card" data-category="workshop">
+                        <div class="speaker-full-image">
+                            <i class="fas fa-user"></i>
+                            <span class="speaker-badge">مقدم ورشة</span>
+                        </div>
+                        <div class="speaker-full-info">
+                            <h3>أ. خالد الرشيد</h3>
+                            <p class="speaker-full-title">مطور تطبيقات تعليمية</p>
+                            <p class="speaker-full-bio">
+                                مؤسس عدة منصات تعليمية لتعليم اللغة العربية. خبير في تطوير
+                                التطبيقات التفاعلية والألعاب التعليمية.
+                            </p>
+                            <div class="speaker-full-topic">
+                                <h4>عنوان الورشة</h4>
+                                <p>تطوير تطبيقات تعلم اللغة العربية</p>
+                            </div>
+                            <div class="speaker-full-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المتحدث 6 -->
+                    <div class="speaker-full-card" data-category="workshop">
+                        <div class="speaker-full-image">
+                            <i class="fas fa-user"></i>
+                            <span class="speaker-badge">مقدم ورشة</span>
+                        </div>
+                        <div class="speaker-full-info">
+                            <h3>الأستاذ أحمد الخطاط</h3>
+                            <p class="speaker-full-title">خطاط ومصمم</p>
+                            <p class="speaker-full-bio">
+                                فنان وخطاط متميز، حائز على عدة جوائز دولية في فن الخط العربي.
+                                يقدم ورش عمل في الخط العربي حول العالم.
+                            </p>
+                            <div class="speaker-full-topic">
+                                <h4>عنوان الورشة</h4>
+                                <p>فن الخط العربي للمبتدئين</p>
+                            </div>
+                            <div class="speaker-full-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المتحدث 7 -->
+                    <div class="speaker-full-card" data-category="panel">
+                        <div class="speaker-full-image">
+                            <i class="fas fa-user"></i>
+                            <span class="speaker-badge">مشارك في الجلسات</span>
+                        </div>
+                        <div class="speaker-full-info">
+                            <h3>د. سارة المنصور</h3>
+                            <p class="speaker-full-title">أستاذة الأدب العربي - جامعة الأزهر</p>
+                            <p class="speaker-full-bio">
+                                باحثة متخصصة في الأدب العربي المعاصر ونقد النص.
+                                لها العديد من المؤلفات في مجال الأدب والنقد.
+                            </p>
+                            <div class="speaker-full-topic">
+                                <h4>الجلسة</h4>
+                                <p>الأدب العربي في عصر العولمة</p>
+                            </div>
+                            <div class="speaker-full-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المتحدث 8 -->
+                    <div class="speaker-full-card" data-category="panel">
+                        <div class="speaker-full-image">
+                            <i class="fas fa-user"></i>
+                            <span class="speaker-badge">مشارك في الجلسات</span>
+                        </div>
+                        <div class="speaker-full-info">
+                            <h3>د. يوسف العمري</h3>
+                            <p class="speaker-full-title">خبير تعليم العربية لغير الناطقين</p>
+                            <p class="speaker-full-bio">
+                                مؤسس برنامج تعليم العربية للناطقين بغيرها في عدة جامعات عالمية.
+                                صاحب منهج متميز في تعليم العربية.
+                            </p>
+                            <div class="speaker-full-topic">
+                                <h4>الجلسة</h4>
+                                <p>تحديات تعليم العربية لغير الناطقين بها</p>
+                            </div>
+                            <div class="speaker-full-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+                <p>&copy; 2025 المؤتمر الدولي للغة العربية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu
+        document.getElementById('mobileToggle').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+        
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const speakerCards = document.querySelectorAll('.speaker-full-card');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Update active button
+                filterBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filter = this.dataset.filter;
+                
+                speakerCards.forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.style.display = 'block';
+                        card.style.animation = 'fadeInUp 0.5s ease forwards';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# Core dumps / crash files
+core
+core.*
+*.core
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (if later used)
+node_modules/
+dist/
+.build/
+
+# Logs
+*.log

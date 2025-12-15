@@ -1,0 +1,9 @@
+# Core dumps
+core
+core.*
+*.core
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,156 @@
+.dayTabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.dayTab {
+  background: white;
+  border: 2px solid var(--border);
+  padding: 20px 40px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  min-width: 160px;
+}
+
+.dayTab:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.dayTabActive {
+  background: var(--gradient);
+  border-color: transparent;
+  box-shadow: var(--shadow-lg);
+}
+
+.dayTabActive .dayNumber,
+.dayTabActive .dayDate {
+  color: white;
+}
+
+.dayNumber {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 5px;
+}
+
+.dayDate {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.scheduleList {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.scheduleItem {
+  display: flex;
+  gap: 30px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  border-right: 4px solid var(--primary-color);
+}
+
+.scheduleItem:hover {
+  transform: translateX(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.scheduleTime {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 120px;
+  font-weight: 600;
+  color: var(--primary-color);
+  font-size: 1.05rem;
+}
+
+.timeIcon {
+  font-size: 1.5rem;
+}
+
+.scheduleContent {
+  flex: 1;
+}
+
+.scheduleHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.scheduleTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.scheduleType {
+  display: inline-block;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.scheduleSpeaker,
+.scheduleLocation {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.speakerIcon,
+.locationIcon {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .dayTabs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dayTab {
+    width: 100%;
+  }
+
+  .scheduleItem {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .scheduleTime {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .scheduleHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

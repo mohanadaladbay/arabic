@@ -1,0 +1,176 @@
+.registrationSection {
+  background: var(--background-alt);
+}
+
+.registrationContent {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.ticketTypes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.ticketCard {
+  background: white;
+  border-radius: 16px;
+  padding: 40px 30px;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  position: relative;
+}
+
+.ticketCard:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color);
+}
+
+.ticketCardFeatured {
+  background: linear-gradient(135deg, #f0f9ff 0%, #faf5ff 100%);
+  border-color: var(--primary-color);
+  transform: scale(1.05);
+}
+
+.ticketCardFeatured:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+.popularBadge {
+  position: absolute;
+  top: -15px;
+  right: 30px;
+  background: var(--gradient);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: var(--shadow);
+}
+
+.ticketHeader {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 25px;
+  border-bottom: 2px solid var(--border);
+}
+
+.ticketName {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 15px;
+}
+
+.ticketPrice {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--primary-color);
+}
+
+.period {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.ticketFeatures {
+  list-style: none;
+}
+
+.ticketFeatures li {
+  padding: 12px 0;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.ticketFeatures li:last-child {
+  border-bottom: none;
+}
+
+.registrationForm {
+  background: white;
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.formGroup {
+  margin-bottom: 25px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+}
+
+.formGroup input,
+.formGroup select {
+  width: 100%;
+  padding: 14px 18px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: 'Cairo', sans-serif;
+  transition: all 0.3s ease;
+  background: var(--background);
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.submitBtn {
+  width: 100%;
+  font-size: 1.2rem;
+  padding: 16px;
+  margin-top: 10px;
+}
+
+.successMessage {
+  background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+  color: #065f46;
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-align: center;
+  border: 2px solid #10b981;
+}
+
+@media (max-width: 768px) {
+  .ticketTypes {
+    grid-template-columns: 1fr;
+  }
+
+  .ticketCardFeatured {
+    transform: scale(1);
+  }
+
+  .ticketCardFeatured:hover {
+    transform: translateY(-10px);
+  }
+
+  .registrationForm {
+    padding: 30px 20px;
+  }
+}

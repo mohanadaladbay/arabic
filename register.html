@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="التسجيل في مؤتمر العربية." />
+  <title>التسجيل | مؤتمر العربية 2026</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="register">
+  <a class="skip-link" href="#content">تخطي إلى المحتوى</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="العودة للصفحة الرئيسية">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2l8 4.5v11L12 22 4 17.5v-11L12 2z" stroke="currentColor" stroke-width="1.5" opacity=".9"/>
+          <path d="M7.2 10.4c1.2-2.4 4.9-3.6 7.4-1.8 2.3 1.6 2.6 5 .6 7.1-2.2 2.3-6.1 2.1-8-.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-title">
+          <strong>مؤتمر العربية 2026</strong>
+          <span>لغة · تقنية · محتوى</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <div class="nav-links">
+          <a data-nav="home" href="./index.html">الرئيسية</a>
+          <a data-nav="speakers" href="./speakers.html">المتحدثون</a>
+          <a data-nav="schedule" href="./schedule.html">البرنامج</a>
+          <a data-nav="register" href="./register.html">التسجيل</a>
+          <a data-nav="contact" href="./contact.html">التواصل</a>
+        </div>
+
+        <div class="header-actions">
+          <button class="btn icon-btn" type="button" data-action="toggle-theme" aria-label="تبديل الوضع">
+            <span aria-hidden="true">◐</span>
+          </button>
+          <a class="btn" href="./schedule.html">عرض البرنامج</a>
+          <button class="btn icon-btn burger" type="button" data-action="toggle-menu" aria-controls="mobilePanel" aria-expanded="false" aria-label="فتح القائمة">
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="container mobile-panel" id="mobilePanel" data-open="false" aria-label="قائمة الهاتف">
+      <a data-nav="home" href="./index.html">الرئيسية</a>
+      <a data-nav="speakers" href="./speakers.html">المتحدثون</a>
+      <a data-nav="schedule" href="./schedule.html">البرنامج</a>
+      <a data-nav="register" href="./register.html">التسجيل</a>
+      <a data-nav="contact" href="./contact.html">التواصل</a>
+    </div>
+  </header>
+
+  <main id="content" class="container" role="main">
+    <section class="section">
+      <h2>التسجيل</h2>
+      <p class="lead">املأ البيانات أدناه. (هذا نموذج واجهة فقط ويتم حفظ الطلب محليًا في المتصفح.)</p>
+
+      <div id="registrationSuccess" class="notice" style="display:none">
+        <strong>تم استلام طلبك</strong>
+        <p>تم حفظ التسجيل محليًا. يمكننا ربطه بخدمة بريد/قاعدة بيانات لاحقًا.</p>
+      </div>
+
+      <div id="registrationError" class="notice" style="display:none; border-color: rgba(239,68,68,.35)"></div>
+
+      <div class="card mt2">
+        <form id="registrationForm" class="form" novalidate>
+          <div class="grid-2">
+            <div class="field">
+              <label for="name">الاسم الكامل</label>
+              <input id="name" name="name" autocomplete="name" required placeholder="مثال: أحمد محمد" />
+              <div class="help">اكتب الاسم كما ترغب ظهوره في بطاقة الحضور.</div>
+            </div>
+            <div class="field">
+              <label for="email">البريد الإلكتروني</label>
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com" />
+              <div class="help">سيستخدم لإرسال التحديثات (عند ربط الخدمة لاحقًا).</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="phone">رقم الهاتف (اختياري)</label>
+              <input id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="05xxxxxxxx" />
+            </div>
+            <div class="field">
+              <label for="org">الجهة/المنظمة (اختياري)</label>
+              <input id="org" name="org" autocomplete="organization" placeholder="جامعة/شركة/مبادرة" />
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="ticket">نوع التذكرة</label>
+              <select id="ticket" name="ticket" required>
+                <option value="" selected>اختر...</option>
+                <option value="حضور عام">حضور عام</option>
+                <option value="طالب/طالبة">طالب/طالبة</option>
+                <option value="ورش عمل">ورش عمل</option>
+                <option value="جهات/مؤسسات">جهات/مؤسسات</option>
+              </select>
+              <div class="help">يمكن إضافة أسعار وسياسة استرجاع لاحقًا.</div>
+            </div>
+            <div class="field">
+              <label for="notes">ملاحظات (اختياري)</label>
+              <input id="notes" name="notes" placeholder="متطلبات غذائية، وصول، إلخ" />
+            </div>
+          </div>
+
+          <div class="flex gap6 wrap">
+            <button class="btn primary" type="submit">تأكيد التسجيل</button>
+            <a class="btn" href="./contact.html">استفسار قبل التسجيل</a>
+          </div>
+        </form>
+      </div>
+
+      <div class="notice mt2">
+        <strong>ملاحظة تقنية</strong>
+        <p>لتفعيل إرسال البريد أو الدفع الإلكتروني، أخبرني بنظامك المفضل (مثل: Stripe / PayTabs / STC Pay) وسأضيف التكامل المناسب.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <strong>مؤتمر العربية 2026</strong>
+        <p>نموذج تسجيل جاهز للربط مع Back-end لاحقًا.</p>
+        <p class="small">© 2026 — جميع الحقوق محفوظة.</p>
+      </div>
+      <div>
+        <strong>روابط سريعة</strong>
+        <div class="list mt1">
+          <a class="btn" href="./speakers.html">المتحدثون</a>
+          <a class="btn" href="./schedule.html">البرنامج</a>
+          <a class="btn" href="./contact.html">التواصل</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>

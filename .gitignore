@@ -1,0 +1,13 @@
+# Ignore core dumps
+core
+core.*
+*.core
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Node / build artifacts (if added later)
+node_modules/
+dist/

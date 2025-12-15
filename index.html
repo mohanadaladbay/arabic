@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مؤتمر اللغة العربية - منصة للتعلم والتبادل الثقافي">
+    <title>مؤتمر اللغة العربية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>مؤتمر اللغة العربية</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link">عن المؤتمر</a></li>
+                <li><a href="#schedule" class="nav-link">البرنامج</a></li>
+                <li><a href="#speakers" class="nav-link">المتحدثون</a></li>
+                <li><a href="#register" class="nav-link">التسجيل</a></li>
+                <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">مؤتمر اللغة العربية</h1>
+            <p class="hero-subtitle">منصة للتعلم والتبادل الثقافي واللغوي</p>
+            <p class="hero-date">15-17 مارس 2024</p>
+            <a href="#register" class="btn btn-primary">سجل الآن</a>
+        </div>
+    </section>
+
+    <!-- عن المؤتمر -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">عن المؤتمر</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        مؤتمر اللغة العربية هو حدث ثقافي وتعليمي يجمع المهتمين باللغة العربية من مختلف أنحاء العالم. 
+                        يهدف المؤتمر إلى تعزيز الحوار الثقافي والتبادل المعرفي في مجال اللغة العربية وآدابها.
+                    </p>
+                    <p>
+                        خلال المؤتمر، ستتاح الفرصة للمشاركين للاستماع إلى محاضرات قيمة، وورش عمل تفاعلية، 
+                        ومناقشات ثرية حول مستقبل اللغة العربية في العصر الحديث.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>متحدث</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>مشارك</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>20+</h3>
+                        <p>ورشة عمل</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>3</h3>
+                        <p>أيام</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- البرنامج -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <h2 class="section-title">برنامج المؤتمر</h2>
+            <div class="schedule-tabs">
+                <button class="tab-btn active" data-day="day1">اليوم الأول</button>
+                <button class="tab-btn" data-day="day2">اليوم الثاني</button>
+                <button class="tab-btn" data-day="day3">اليوم الثالث</button>
+            </div>
+            <div class="schedule-content">
+                <!-- اليوم الأول -->
+                <div class="day-schedule active" id="day1">
+                    <div class="schedule-item">
+                        <div class="schedule-time">09:00 - 10:00</div>
+                        <div class="schedule-details">
+                            <h3>الجلسة الافتتاحية</h3>
+                            <p>كلمة ترحيبية وافتتاح المؤتمر</p>
+                            <span class="schedule-location">القاعة الرئيسية</span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">10:30 - 12:00</div>
+                        <div class="schedule-details">
+                            <h3>محاضرة: مستقبل اللغة العربية في العصر الرقمي</h3>
+                            <p>د. أحمد محمد - أستاذ اللغة العربية</p>
+                            <span class="schedule-location">القاعة الرئيسية</span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">12:00 - 13:00</div>
+                        <div class="schedule-details">
+                            <h3>استراحة غداء</h3>
+                            <span class="schedule-location">قاعة الطعام</span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">13:00 - 15:00</div>
+                        <div class="schedule-details">
+                            <h3>ورشة عمل: تعليم العربية للناطقين بغيرها</h3>
+                            <p>د. فاطمة علي - خبيرة تعليم اللغة</p>
+                            <span class="schedule-location">القاعة الفرعية أ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- اليوم الثاني -->
+                <div class="day-schedule" id="day2">
+                    <div class="schedule-item">
+                        <div class="schedule-time">09:00 - 10:30</div>
+                        <div class="schedule-details">
+                            <h3>محاضرة: الأدب العربي المعاصر</h3>
+                            <p>د. خالد حسن - كاتب وأديب</p>
+                            <span class="schedule-location">القاعة الرئيسية</span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">11:00 - 12:30</div>
+                        <div class="schedule-details">
+                            <h3>جلسة حوارية: اللغة العربية والإعلام</h3>
+                            <p>مشاركون متعددون</p>
+                            <span class="schedule-location">القاعة الرئيسية</span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">12:30 - 13:30</div>
+                        <div class="schedule-details">
+                            <h3>استراحة غداء</h3>
+                            <span class="schedule-location">قاعة الطعام</span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">13:30 - 16:00</div>
+                        <div class="schedule-details">
+                            <h3>ورشة عمل: النحو العربي الحديث</h3>
+                            <p>د. سارة إبراهيم - أستاذة النحو</p>
+                            <span class="schedule-location">القاعة الفرعية ب</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- اليوم الثالث -->
+                <div class="day-schedule" id="day3">
+                    <div class="schedule-item">
+                        <div class="schedule-time">09:00 - 10:30</div>
+                        <div class="schedule-details">
+                            <h3>محاضرة: التراث اللغوي العربي</h3>
+                            <p>د. عمر يوسف - باحث في التراث</p>
+                            <span class="schedule-location">القاعة الرئيسية</span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">11:00 - 12:00</div>
+                        <div class="schedule-details">
+                            <h3>عرض أبحاث المشاركين</h3>
+                            <p>عروض مختصرة</p>
+                            <span class="schedule-location">القاعة الرئيسية</span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">12:00 - 13:00</div>
+                        <div class="schedule-details">
+                            <h3>استراحة غداء</h3>
+                            <span class="schedule-location">قاعة الطعام</span>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">13:00 - 15:00</div>
+                        <div class="schedule-details">
+                            <h3>الجلسة الختامية وتوزيع الشهادات</h3>
+                            <p>اختتام المؤتمر</p>
+                            <span class="schedule-location">القاعة الرئيسية</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المتحدثون -->
+    <section id="speakers" class="speakers">
+        <div class="container">
+            <h2 class="section-title">المتحدثون الرئيسيون</h2>
+            <div class="speakers-grid">
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">د.أ</div>
+                    </div>
+                    <h3>د. أحمد محمد</h3>
+                    <p class="speaker-title">أستاذ اللغة العربية</p>
+                    <p class="speaker-bio">خبير في اللغة العربية وآدابها، له العديد من المؤلفات والبحوث العلمية.</p>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">د.ف</div>
+                    </div>
+                    <h3>د. فاطمة علي</h3>
+                    <p class="speaker-title">خبيرة تعليم اللغة</p>
+                    <p class="speaker-bio">متخصصة في تعليم العربية للناطقين بغيرها، لها خبرة واسعة في هذا المجال.</p>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">د.خ</div>
+                    </div>
+                    <h3>د. خالد حسن</h3>
+                    <p class="speaker-title">كاتب وأديب</p>
+                    <p class="speaker-bio">كاتب معروف في الأدب العربي المعاصر، حاصل على عدة جوائز أدبية.</p>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">د.س</div>
+                    </div>
+                    <h3>د. سارة إبراهيم</h3>
+                    <p class="speaker-title">أستاذة النحو</p>
+                    <p class="speaker-bio">باحثة في النحو العربي، لها إسهامات مهمة في تطوير مناهج النحو.</p>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">د.ع</div>
+                    </div>
+                    <h3>د. عمر يوسف</h3>
+                    <p class="speaker-title">باحث في التراث</p>
+                    <p class="speaker-bio">متخصص في التراث اللغوي العربي، له بحوث قيمة في هذا المجال.</p>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <div class="speaker-placeholder">د.م</div>
+                    </div>
+                    <h3>د. محمد عبدالله</h3>
+                    <p class="speaker-title">أستاذ البلاغة</p>
+                    <p class="speaker-bio">خبير في البلاغة العربية، له مؤلفات عديدة في هذا التخصص.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التسجيل -->
+    <section id="register" class="register">
+        <div class="container">
+            <h2 class="section-title">سجل في المؤتمر</h2>
+            <div class="register-content">
+                <div class="register-info">
+                    <h3>لماذا تشارك؟</h3>
+                    <ul>
+                        <li>فرصة للقاء الخبراء والباحثين</li>
+                        <li>ورش عمل تفاعلية ومحاضرات قيمة</li>
+                        <li>شهادة مشاركة معتمدة</li>
+                        <li>مواد المؤتمر والوصول للجلسات المسجلة</li>
+                        <li>شبكة تواصل مع المهتمين باللغة العربية</li>
+                    </ul>
+                    <div class="pricing">
+                        <div class="price-item">
+                            <h4>طالب</h4>
+                            <p class="price">500 ريال</p>
+                        </div>
+                        <div class="price-item">
+                            <h4>عضو هيئة تدريس</h4>
+                            <p class="price">800 ريال</p>
+                        </div>
+                        <div class="price-item">
+                            <h4>عام</h4>
+                            <p class="price">1000 ريال</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="register-form" id="registerForm">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">نوع التسجيل</label>
+                        <select id="category" name="category" required>
+                            <option value="">اختر نوع التسجيل</option>
+                            <option value="student">طالب</option>
+                            <option value="faculty">عضو هيئة تدريس</option>
+                            <option value="general">عام</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="organization">المؤسسة/الجامعة</label>
+                        <input type="text" id="organization" name="organization">
+                    </div>
+                    <div class="form-group">
+                        <label for="notes">ملاحظات (اختياري)</label>
+                        <textarea id="notes" name="notes" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">إرسال التسجيل</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- اتصل بنا -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">اتصل بنا</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>البريد الإلكتروني</h3>
+                        <p>info@arabic-conference.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>الهاتف</h3>
+                        <p>+966 12 345 6789</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>العنوان</h3>
+                        <p>الرياض، المملكة العربية السعودية</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>ساعات العمل</h3>
+                        <p>الأحد - الخميس: 9:00 ص - 5:00 م</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">الاسم</label>
+                        <input type="text" id="contactName" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">البريد الإلكتروني</label>
+                        <input type="email" id="contactEmail" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactSubject">الموضوع</label>
+                        <input type="text" id="contactSubject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">الرسالة</label>
+                        <textarea id="contactMessage" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>مؤتمر اللغة العربية</h3>
+                    <p>منصة للتعلم والتبادل الثقافي واللغوي</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#about">عن المؤتمر</a></li>
+                        <li><a href="#schedule">البرنامج</a></li>
+                        <li><a href="#speakers">المتحدثون</a></li>
+                        <li><a href="#register">التسجيل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تابعنا</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="تويتر">تويتر</a>
+                        <a href="#" aria-label="فيسبوك">فيسبوك</a>
+                        <a href="#" aria-label="إنستغرام">إنستغرام</a>
+                        <a href="#" aria-label="لينكد إن">لينكد إن</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 مؤتمر اللغة العربية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
